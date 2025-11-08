@@ -1,0 +1,475 @@
+/* === BASE === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1f5f9; 
+    color: #1e293b; 
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #3b82f6;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* === NAVBAR === */
+.navbar {
+    background: #1e3a8a; 
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    text-align: center;
+    flex: 1;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+/* === DROPDOWN BURGER MENU === */
+.user-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.user-dropdown-toggle {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.4rem;
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.user-dropdown-toggle:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.user-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    min-width: 220px;
+    z-index: 1000;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.user-dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-section {
+    padding: 16px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.dropdown-section:last-child {
+    border-bottom: none;
+}
+
+.dropdown-item {
+    display: block;
+    width: 100%;
+    padding: 10px 16px;
+    background: none;
+    border: none;
+    text-align: left;
+    color: #334155;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.dropdown-item:hover {
+    background: #f1f5f9;
+    color: #1e3a8a;
+}
+
+.dropdown-divider {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 12px 0;
+}
+
+.logout-btn {
+    color: #dc2626 !important;
+    font-weight: 600;
+}
+
+.logout-btn:hover {
+    background: #fee2e2 !important;
+}
+
+/* === CARD === */
+.card {
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    padding: 28px;
+    margin-bottom: 28px;
+    border: 1px solid #e2e8f0;
+}
+
+.card-header {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #1e3a8a;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #3b82f6;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* === BUTTON === */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(59, 130, 246, 0.3);
+}
+
+.btn:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(59, 130, 246, 0.4);
+}
+
+.btn-block {
+    width: 100%;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #3b82f6;
+    color: #3b82f6;
+}
+
+.btn-outline:hover {
+    background: #eff6ff;
+}
+
+/* === BADGE STATUS === */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-success { background: #dbeafe; color: #1e40af; } /* Biru muda */
+.badge-warning { background: #fef3c7; color: #b45309; } /* Kuning muda */
+.badge-danger  { background: #fee2e2; color: #dc2626; } /* Merah muda */
+.badge-secondary { background: #f1f5f9; color: #475569; }
+
+/* === TABLE === */
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.table th,
+.table td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.table th {
+    background-color: #f1f5f9;
+    font-weight: 700;
+    color: #1e3a8a;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/* .table tbody tr:hover {
+    background: #f8fafc;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+} */
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* === BADGE === */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-danger { background: #fee2e2; color: #dc2626; }
+.badge-success { background: #ecfdf5; color: #16a34a; }
+.badge-warning { background: #fef3c7; color: #b45309; }
+.badge-secondary { background: #f1f5f9; color: #475569; }
+
+/* === BUTTON === */
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(59, 130, 246, 0.3);
+}
+
+.btn:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(59, 130, 246, 0.4);
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+}
+
+/* === FORM === */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.form-control {
+    width: 100%;
+    padding: 14px 16px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #1e293b;
+    transition: all 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* === ALERT === */
+.alert {
+    padding: 16px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.alert-success {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #16a34a;
+}
+
+/* === FOOTER === */
+.footer {
+    text-align: center;
+    padding: 24px;
+    color: #64748b;
+    font-size: 0.9rem;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 40px;
+    background: #f1f5f9;
+}
+
+/* === DROPDOWN MENU STYLING === */
+.dropdown-menu-content {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    min-width: 220px;
+    padding: 16px;
+    z-index: 1000;
+}
+
+.dropdown-item {
+    display: block;
+    padding: 10px 16px;
+    color: #e2e8f0;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+    border-radius: 6px;
+}
+
+.dropdown-item:hover {
+    background: #334155;
+    color: white;
+}
+
+.dropdown-divider {
+    height: 1px;
+    background: #475569;
+    margin: 12px 0;
+}
+
+.filter-section {
+    padding: 12px 0;
+}
+
+.filter-title {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #94a3b8;
+    margin-bottom: 8px;
+}
+
+.filter-option {
+    display: block;
+    padding: 8px 16px;
+    color: #cbd5e1;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: background 0.2s;
+    border-radius: 6px;
+}
+
+.filter-option:hover {
+    background: #334155;
+    color: white;
+}
+
+.logout-btn {
+    width: 100%;
+    text-align: left;
+    padding: 10px 16px;
+    background: none;
+    border: none;
+    color: #fca5a5;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.logout-btn:hover {
+    background: #7f1d1d;
+    color: #fee2e2;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+    .navbar .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    /* Tabel jadi card di HP */
+    .table thead {
+        display: none;
+    }
+
+    .table, .table tbody, .table tr, .table td {
+        display: block;
+        width: 100%;
+    }
+
+    .table tr {
+        margin-bottom: 16px;
+        background: white;
+        border-radius: 10px;
+        padding: 16px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .table td {
+        text-align: right;
+        padding: 10px 0 !important;
+        position: relative;
+    }
+
+    .table td:before {
+        content: attr(data-label) ": ";
+        font-weight: bold;
+        float: left;
+        text-align: left;
+        color: #1e3a8a;
+    }
+}
